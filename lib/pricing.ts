@@ -4,3 +4,5 @@ export const plans={
  lifetime:{key:"lifetime" as const,label:"SekolaPro · Sekali Beli",price:149000,originalPrice:298000,discountPercent:50,days:null,caption:"Sekali bayar · akses seterusnya untuk satu sekolah"}
 };
 export const rupiah=(n:number)=>new Intl.NumberFormat("id-ID",{style:"currency",currency:"IDR",maximumFractionDigits:0}).format(n);
+
+export const checkoutUrls={monthly:"https://cartordernow.form.id/sekolapro-akses-per-bulan-",lifetime:"https://cartordernow.form.id/sekolapro-akses-life-time---selamanya"} as const;
