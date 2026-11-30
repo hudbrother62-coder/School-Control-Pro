@@ -10,13 +10,12 @@ assert.equal(checkoutUrls?.monthly,'https://cartordernow.form.id/sekolapro-akses
 assert.equal(checkoutUrls?.lifetime,'https://cartordernow.form.id/sekolapro-akses-life-time---selamanya');
 assert.equal(plans.monthly.price,99000);
 assert.equal(plans.lifetime.price,149000);
-assert.equal(plans.lifetime.originalPrice,298000);
-assert.equal(plans.lifetime.price*2,plans.lifetime.originalPrice);
-assert.equal(plans.lifetime.discountPercent,50);
+assert.equal(plans.lifetime.priceAfterPromo,599000);
+assert.equal(plans.lifetime.promoMemberLimit,100);
 assert.equal(plans.lifetime.days,null);
 const landing=fs.readFileSync('components/SekolaLanding.tsx','utf8');
 assert(landing.includes('plans.monthly.price')&&landing.includes('plans.lifetime.price'));
-assert(landing.includes('plans.lifetime.originalPrice')&&landing.includes('plans.lifetime.discountPercent'));
+assert(landing.includes('plans.lifetime.priceAfterPromo')&&landing.includes('plans.lifetime.promoMemberLimit')&&landing.includes('member ke-101'));
 assert(landing.includes("open('pricing')"));
 assert(landing.includes('href={checkoutUrls.monthly}')&&landing.includes('href={checkoutUrls.lifetime}'),'Each package links to its own checkout');
-console.log('PASS: monthly and lifetime pricing, exact discount, both landing options.');
+console.log('PASS: monthly and lifetime pricing, first-100-member promo, both landing options.');
