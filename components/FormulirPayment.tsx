@@ -3,10 +3,11 @@
 import {useEffect,useId,useRef,useState} from "react";
 import {createPortal} from "react-dom";
 import {CreditCard,ExternalLink,LoaderCircle,LockKeyhole,ShieldCheck,X} from "lucide-react";
+import {checkoutUrls} from "@/lib/pricing";
 import "./formulir-checkout.css";
 
 // Provider URL supplied by the product owner. Payment is NOT confirmed by opening this link.
-const CHECKOUT_URL="https://profit-meledak.store/sekolapro";
+const CHECKOUT_URL=checkoutUrls.monthly;
 type FrameState="loading"|"loaded"|"error";
 
 export default function FormulirPayment({schoolName}:{schoolName:string}){

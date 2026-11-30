@@ -11,7 +11,7 @@ assert(app.includes('<PaymentWall schoolId={schoolId}'),"Expired schools should 
 assert(wall.includes('Masa Demo Sekolapro Telah Berakhir'),"Expired trial must have distinct notice");
 assert(wall.includes('Akses Sekolah Sedang Dinonaktifkan'),"Admin-paused account must have distinct notice");
 assert(wall.includes('owner?<FormulirPayment')&&wall.includes('!paused&&'),"Checkout must be owner-only and unavailable for paused schools");
-assert(form.includes('https://profit-meledak.store/sekolapro'),"Use owner-provided checkout URL");
+assert(form.includes('const CHECKOUT_URL=checkoutUrls.monthly;'),"Renewal uses the centralized monthly checkout URL");
 assert(form.includes('src={CHECKOUT_URL}')&&form.includes('target="_blank"'),"Provide in-app iframe and direct browser fallback");
 assert(form.includes('sandbox="allow-scripts allow-same-origin allow-forms')&&form.includes('allow="payment *"'),"Sandbox payment embed properly");
 assert(form.includes('Pembayaran tidak otomatis mengaktifkan akun')&&form.includes('Super Admin mengonfirmasi'),"Checkout must never unlock paid access");
