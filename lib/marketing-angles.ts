@@ -1,9 +1,8 @@
 export const marketingAngles = {
   "kepala-sekolah": {
     "role": "Kepala Sekolah",
-    "headline": "Berhenti mengejar laporan. Kendalikan sekolah dari satu dashboard.",
-    "description": "Pantau program, supervisi, jurnal guru dan dokumen sekolah tanpa harus menagih berkas satu per satu.",
-    "image": "office-day.webp",
+    "headline": "Pimpin sekolah. Bukan mengejar laporan setiap hari.",
+    "description": "Pantau kinerja, supervisi, program kerja dan dokumen sekolah dari satu dashboard. SekolaPro membantu kepala sekolah mengambil keputusan dari data yang sudah tercatat.",
     "features": [
       {
         "title": "Dashboard operasional",
@@ -26,23 +25,19 @@ export const marketingAngles = {
         "detail": "Tinjau catatan mengajar tanpa memburu buku jurnal."
       }
     ],
-    "workspace": "Ringkasan operasional",
-    "tabs": [
-      "Program kerja",
-      "Supervisi guru",
-      "Jurnal mengajar"
-    ],
-    "rows": [
-      "Rapat evaluasi",
-      "Supervisi kelas",
-      "Review jurnal"
+    "problemHeading": "Sudah berapa kali Anda harus meminta laporan yang sama?",
+    "pains": [
+      "Meminta laporan satu per satu dari guru dan staf",
+      "Dokumen RKJM, RKT dan SOP dimulai dari halaman kosong",
+      "Supervisi dan tindak lanjut sulit dipantau",
+      "Program sekolah berjalan tanpa PIC atau tenggat",
+      "Jurnal guru tersimpan di banyak tempat"
     ]
   },
   "guru": {
     "role": "Guru Kelas / Mapel",
-    "headline": "Mengajar seharusnya bukan berarti begadang setiap malam.",
-    "description": "Siapkan draf Modul Ajar, RPP, LKPD dan soal dengan AI. Kelola absensi, nilai dan jurnal kelas dalam satu sistem.",
-    "image": "classroom-day.webp",
+    "headline": "Sudahi lembur administrasi. Fokus kembali mengajar.",
+    "description": "Buat draf Modul Ajar, RPP, LKPD hingga soal dan rubrik dengan AI. Kelola absensi, nilai dan jurnal mengajar dalam satu aplikasi.",
     "features": [
       {
         "title": "Modul Ajar, RPP & LKPD",
@@ -65,23 +60,19 @@ export const marketingAngles = {
         "detail": "Lihat jadwal mingguan serta riwayat kelas."
       }
     ],
-    "workspace": "Perangkat ajar AI",
-    "tabs": [
-      "Modul Ajar",
-      "RPP & LKPD",
-      "Soal & rubrik"
-    ],
-    "rows": [
-      "Modul ajar Bahasa Indonesia",
-      "LKPD Matematika",
-      "Rubrik penilaian"
+    "problemHeading": "Pulang mengajar, masih harus mengerjakan administrasi?",
+    "pains": [
+      "Menghabiskan malam menyusun Modul Ajar, RPP dan LKPD",
+      "Mengetik ulang nama siswa untuk absensi dan nilai",
+      "Menyusun soal, kunci jawaban dan rubrik dari nol",
+      "Merekap jurnal mengajar setiap akhir bulan",
+      "Mencari jadwal dan riwayat kehadiran di banyak berkas"
     ]
   },
   "bendahara": {
     "role": "Bendahara / Staf Keuangan",
-    "headline": "Uang sekolah harus jelas. Bukan dicari saat akhir bulan.",
-    "description": "Kelola SPP, tunggakan, bukti transaksi, anggaran dan laporan kas dari satu ruang kerja.",
-    "image": "office-day.webp",
+    "headline": "Kendalikan uang sekolah. Jangan tunggu akhir bulan.",
+    "description": "Kelola SPP, pembayaran, bukti transaksi, tunggakan dan laporan kas dalam satu sistem keuangan sekolah.",
     "features": [
       {
         "title": "SPP & kas",
@@ -104,23 +95,19 @@ export const marketingAngles = {
         "detail": "Susun rekap dari transaksi yang telah dimasukkan."
       }
     ],
-    "workspace": "Keuangan & tagihan",
-    "tabs": [
-      "Tagihan siswa",
-      "Pembayaran",
-      "Buku kas"
-    ],
-    "rows": [
-      "Tagihan SPP",
-      "Bukti pembayaran",
-      "Realisasi anggaran"
+    "problemHeading": "Berapa banyak transaksi yang harus Anda cocokkan ulang?",
+    "pains": [
+      "Pembayaran SPP tercecer di catatan terpisah",
+      "Bukti transaksi sulit ditemukan kembali",
+      "Sisa tagihan siswa belum jelas",
+      "Anggaran dan realisasi sulit dibandingkan",
+      "Laporan kas harus direkap ulang"
     ]
   },
   "tata-usaha": {
     "role": "Operator / Tata Usaha",
-    "headline": "Satu data siswa. Bukan belasan file Excel.",
-    "description": "Impor data induk sekolah, temukan informasi dengan cepat, dan susun laporan tanpa mengulang input yang sama.",
-    "image": "office-scene.webp",
+    "headline": "Satu kali input. Data sekolah siap digunakan kembali.",
+    "description": "Kelola data siswa, kelas, guru, identitas sekolah dan laporan tanpa terus berpindah antarfile Excel.",
     "features": [
       {
         "title": "Impor Excel",
@@ -143,23 +130,19 @@ export const marketingAngles = {
         "detail": "Cari dan filter data tanpa berpindah-pindah berkas."
       }
     ],
-    "workspace": "Data induk sekolah",
-    "tabs": [
-      "Siswa",
-      "Kelas",
-      "Guru & staf"
-    ],
-    "rows": [
-      "Data siswa",
-      "Daftar kelas",
-      "Identitas sekolah"
+    "problemHeading": "Masih membuka banyak file hanya untuk menemukan satu data?",
+    "pains": [
+      "Data siswa dan guru tersebar di berbagai file Excel",
+      "Data induk diketik ulang untuk pekerjaan berbeda",
+      "Permintaan laporan yang sama datang berulang kali",
+      "Kop dan identitas dokumen tidak konsisten",
+      "Mencari satu data memakan waktu"
     ]
   },
   "bk": {
     "role": "Guru BK",
-    "headline": "Fokus membimbing siswa. Bukan mengejar catatan kasus yang tercecer.",
-    "description": "Kelola konseling, asesmen, riwayat siswa dan tindak lanjut secara terstruktur sesuai hak akses.",
-    "image": "counseling-day.webp",
+    "headline": "Fokus membimbing siswa. Bukan mengejar catatan kasus.",
+    "description": "Kelola layanan konseling, asesmen, riwayat siswa dan tindak lanjut dalam satu ruang kerja BK dengan akses sesuai kewenangan.",
     "features": [
       {
         "title": "Riwayat kasus",
@@ -182,23 +165,19 @@ export const marketingAngles = {
         "detail": "Gunakan ringkasan agregat tanpa memublikasikan catatan rahasia."
       }
     ],
-    "workspace": "Bimbingan konseling",
-    "tabs": [
-      "Asesmen kebutuhan",
-      "Konseling",
-      "Tindak lanjut"
-    ],
-    "rows": [
-      "Layanan individu",
-      "Layanan kelompok",
-      "Rencana tindak lanjut"
+    "problemHeading": "Jangan sampai kasus siswa berhenti sebagai catatan.",
+    "pains": [
+      "Riwayat kasus dan tindak lanjut tercecer",
+      "Catatan layanan konseling terpisah",
+      "Asesmen kebutuhan dan program BK sulit disatukan",
+      "Kunjungan rumah dan rujukan belum terdokumentasi rapi",
+      "Menyusun laporan tanpa membuka catatan rahasia"
     ]
   },
   "kurikulum": {
     "role": "Wakasek Kurikulum",
-    "headline": "Program kurikulum jangan hanya selesai di atas kertas.",
-    "description": "Pantau jurnal mengajar, penugasan, perangkat ajar dan progres program dalam satu ruang kerja.",
-    "image": "classroom-scene.webp",
+    "headline": "Kurikulum berjalan. Progresnya juga harus terlihat.",
+    "description": "Pantau agenda guru, jurnal mengajar, program kerja dan perangkat ajar dengan bantuan AI dalam satu sistem.",
     "features": [
       {
         "title": "Agenda & penugasan",
@@ -221,23 +200,19 @@ export const marketingAngles = {
         "detail": "Gunakan bantuan AI untuk draf yang dapat distandardisasi dan ditinjau."
       }
     ],
-    "workspace": "Kurikulum & akademik",
-    "tabs": [
-      "Jurnal guru",
-      "Perangkat ajar",
-      "Program kerja"
-    ],
-    "rows": [
-      "Penugasan guru",
-      "Review jurnal",
-      "Program semester"
+    "problemHeading": "Program sudah disusun, tetapi bagaimana pelaksanaannya?",
+    "pains": [
+      "Agenda dan penugasan guru tersebar",
+      "Jurnal dan kehadiran mengajar sulit dipantau",
+      "Rekap akademik dibuat ulang setiap periode",
+      "Program kerja belum jelas PIC dan tenggatnya",
+      "Perangkat ajar guru membutuhkan peninjauan dan penyelarasan"
     ]
   },
   "kesiswaan": {
     "role": "Wakasek Kesiswaan",
-    "headline": "Catat pelanggaran. Pantau pembinaan. Jangan berhenti di buku catatan.",
-    "description": "Kelola disiplin, prestasi, riwayat siswa dan tindak lanjut dari data yang saling terhubung.",
-    "image": "campus-day.webp",
+    "headline": "Jangan hanya mencatat pelanggaran. Pastikan pembinaan berlanjut.",
+    "description": "Kelola pelanggaran, prestasi, pembinaan dan laporan kesiswaan dari satu riwayat yang terstruktur.",
     "features": [
       {
         "title": "Disiplin & prestasi",
@@ -260,23 +235,19 @@ export const marketingAngles = {
         "detail": "Gunakan rekap dari data yang sudah dimasukkan."
       }
     ],
-    "workspace": "Disiplin & prestasi",
-    "tabs": [
-      "Pelanggaran",
-      "Prestasi",
-      "Pembinaan"
-    ],
-    "rows": [
-      "Catatan kedisiplinan",
-      "Rekap prestasi",
-      "Tindak lanjut pembinaan"
+    "problemHeading": "Catatan kedisiplinan tidak cukup jika tindak lanjutnya hilang.",
+    "pains": [
+      "Pelanggaran dan prestasi dicatat terpisah",
+      "Pembinaan tidak terdokumentasi dengan rapi",
+      "Pola disiplin per kelas sulit ditinjau",
+      "Riwayat siswa dan surat tersebar",
+      "Laporan kesiswaan dikerjakan ulang"
     ]
   },
   "yayasan": {
     "role": "Pengurus Yayasan / Pemilik",
-    "headline": "Ketahui apa yang berjalan di sekolah tanpa mengurus semuanya sendiri.",
-    "description": "Pantau laporan operasional dan tanggung jawab tim sesuai hak akses yang diberikan.",
-    "image": "campus-scene.webp",
+    "headline": "Awasi sekolah tanpa mengambil alih pekerjaan setiap bagian.",
+    "description": "Pantau ringkasan operasional, tanggung jawab tim dan laporan sesuai kewenangan dalam satu sistem sekolah.",
     "features": [
       {
         "title": "Pemantauan",
@@ -299,23 +270,19 @@ export const marketingAngles = {
         "detail": "Kelola berbagai kebutuhan dalam satu ruang kerja sekolah."
       }
     ],
-    "workspace": "Ringkasan sekolah",
-    "tabs": [
-      "Operasional",
-      "Program & tugas",
-      "Laporan"
-    ],
-    "rows": [
-      "Review kegiatan",
-      "Program kerja",
-      "Laporan operasional"
+    "problemHeading": "Ingin mengetahui kondisi sekolah tanpa terus menanyakan progres?",
+    "pains": [
+      "Harus meminta informasi ke setiap bagian",
+      "Hak akses antarperan belum tertata",
+      "Laporan lintas bagian sulit dikumpulkan",
+      "Tanggung jawab pekerjaan tidak terlihat jelas",
+      "Terlalu banyak aplikasi yang berjalan terpisah"
     ]
   },
   "hr": {
     "role": "HR / SDM",
-    "headline": "Presensi sampai payroll. Jangan biarkan data pegawai tercecer.",
-    "description": "Kelola kehadiran, koreksi absensi, izin, cuti dan slip gaji dengan pembagian hak akses.",
-    "image": "office-diorama.webp",
+    "headline": "Presensi, izin hingga payroll. Kelola SDM tanpa data tercecer.",
+    "description": "Kelola kehadiran guru dan staf, koreksi presensi, persetujuan izin serta administrasi penggajian sesuai hak akses.",
     "features": [
       {
         "title": "Presensi",
@@ -338,23 +305,19 @@ export const marketingAngles = {
         "detail": "Pegawai mengakses slip pribadi sesuai izin."
       }
     ],
-    "workspace": "SDM & payroll",
-    "tabs": [
-      "Presensi",
-      "Izin & cuti",
-      "Payroll"
-    ],
-    "rows": [
-      "Rekap presensi",
-      "Pengajuan izin",
-      "Review payroll"
+    "problemHeading": "Administrasi pegawai tidak seharusnya menjadi pekerjaan berulang.",
+    "pains": [
+      "Presensi dan jadwal kerja dicatat terpisah",
+      "Kesalahan absensi tidak memiliki riwayat koreksi yang jelas",
+      "Izin dan cuti tersebar di pesan pribadi",
+      "Review dan persetujuan payroll belum terstruktur",
+      "Slip gaji dibagikan secara manual"
     ]
   },
   "perpustakaan": {
     "role": "Pustakawan",
-    "headline": "Buku boleh berpindah tangan. Jejak peminjamannya jangan hilang.",
+    "headline": "Buku boleh berpindah tangan. Jejaknya jangan hilang.",
     "description": "Kelola katalog, anggota, peminjaman, pengembalian dan laporan perpustakaan tanpa bergantung pada buku tulis.",
-    "image": "book-students.webp",
     "features": [
       {
         "title": "Peminjaman digital",
@@ -397,23 +360,24 @@ export const marketingAngles = {
         "detail": "Akses modul perpustakaan dan pekerjaan lain sesuai peran."
       }
     ],
-    "workspace": "Perpustakaan",
-    "tabs": [
-      "Katalog buku",
-      "Peminjaman",
-      "Pengembalian"
-    ],
-    "rows": [
-      "Data katalog",
-      "Pinjaman aktif",
-      "Rekap pengembalian"
+    "problemHeading": "Berapa banyak waktu habis hanya untuk mencari buku dan peminjam?",
+    "pains": [
+      "Peminjaman masih dicatat di buku tulis",
+      "Sulit melacak siapa yang memegang buku",
+      "Keterlambatan pengembalian tidak terpantau",
+      "Katalog sulit dicari",
+      "Laporan bulanan dikerjakan sampai malam",
+      "Data Excel perlu dipindahkan",
+      "Pengadaan dan perawatan buku tercecer",
+      "Kunjungan dan kegiatan literasi belum rapi",
+      "Data anggota harus diinput ulang",
+      "Merangkap tugas guru atau TU"
     ]
   },
   "sarpras": {
     "role": "Petugas Sarpras",
-    "headline": "Jangan tunggu barang hilang baru mencari catatan aset.",
-    "description": "Pantau inventaris per ruang, kondisi barang, peminjaman dan perawatan dari satu sistem.",
-    "image": "school-diorama.webp",
+    "headline": "Ketahui lokasi setiap aset. Sebelum barang hilang jejak.",
+    "description": "Kelola inventaris per ruang, kondisi barang, peminjaman, perawatan dan stok opname dalam satu sistem sarpras.",
     "features": [
       {
         "title": "Inventaris",
@@ -436,16 +400,13 @@ export const marketingAngles = {
         "detail": "Kelola penerimaan, mutasi dan rekap sarpras."
       }
     ],
-    "workspace": "Inventaris sarpras",
-    "tabs": [
-      "Inventaris",
-      "Peminjaman",
-      "Perawatan"
-    ],
-    "rows": [
-      "Daftar inventaris",
-      "Permintaan barang",
-      "Jadwal perawatan"
+    "problemHeading": "Saat barang tidak ditemukan, apakah catatannya bisa dipercaya?",
+    "pains": [
+      "Aset berpindah ruangan tanpa riwayat yang jelas",
+      "Kondisi barang dan perawatan sulit dipantau",
+      "Peminjaman dan permintaan tercecer",
+      "Stok opname masih direkap manual",
+      "Pengadaan dan laporan sarpras tersebar"
     ]
   }
 } as const;
