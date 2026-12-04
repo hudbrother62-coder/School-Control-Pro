@@ -1,8 +1,8 @@
 export const marketingAngles = {
   "kepala-sekolah": {
     "role": "Kepala Sekolah",
-    "headline": "Jangan habiskan hari mengejar laporan. Kendalikan sekolah dari satu dashboard.",
-    "description": "Dari supervisi sampai program kerja, lihat pekerjaan tim tanpa harus meminta berkas satu per satu.",
+    "headline": "Berhenti mengejar laporan. Kendalikan sekolah dari satu dashboard.",
+    "description": "Pantau program, supervisi, jurnal guru dan dokumen sekolah tanpa harus menagih berkas satu per satu.",
     "image": "office-day.webp",
     "features": [
       {
@@ -25,12 +25,23 @@ export const marketingAngles = {
         "title": "Jurnal guru",
         "detail": "Tinjau catatan mengajar tanpa memburu buku jurnal."
       }
+    ],
+    "workspace": "Ringkasan operasional",
+    "tabs": [
+      "Program kerja",
+      "Supervisi guru",
+      "Jurnal mengajar"
+    ],
+    "rows": [
+      "Rapat evaluasi",
+      "Supervisi kelas",
+      "Review jurnal"
     ]
   },
   "guru": {
     "role": "Guru Kelas / Mapel",
-    "headline": "Berhenti begadang karena administrasi. Waktu Anda lebih berharga untuk mengajar.",
-    "description": "Buat draf perangkat ajar dengan AI, kelola absensi dan nilai, lalu fokus pada kebutuhan siswa.",
+    "headline": "Mengajar seharusnya bukan berarti begadang setiap malam.",
+    "description": "Siapkan draf Modul Ajar, RPP, LKPD dan soal dengan AI. Kelola absensi, nilai dan jurnal kelas dalam satu sistem.",
     "image": "classroom-day.webp",
     "features": [
       {
@@ -53,12 +64,23 @@ export const marketingAngles = {
         "title": "Jadwal & kehadiran",
         "detail": "Lihat jadwal mingguan serta riwayat kelas."
       }
+    ],
+    "workspace": "Perangkat ajar AI",
+    "tabs": [
+      "Modul Ajar",
+      "RPP & LKPD",
+      "Soal & rubrik"
+    ],
+    "rows": [
+      "Modul ajar Bahasa Indonesia",
+      "LKPD Matematika",
+      "Rubrik penilaian"
     ]
   },
   "bendahara": {
     "role": "Bendahara / Staf Keuangan",
-    "headline": "Jangan tunggu akhir bulan untuk tahu uang sekolah ke mana.",
-    "description": "Pantau tagihan, pembayaran, tunggakan dan kas dari data transaksi yang tercatat.",
+    "headline": "Uang sekolah harus jelas. Bukan dicari saat akhir bulan.",
+    "description": "Kelola SPP, tunggakan, bukti transaksi, anggaran dan laporan kas dari satu ruang kerja.",
     "image": "office-day.webp",
     "features": [
       {
@@ -81,12 +103,23 @@ export const marketingAngles = {
         "title": "Laporan kas",
         "detail": "Susun rekap dari transaksi yang telah dimasukkan."
       }
+    ],
+    "workspace": "Keuangan & tagihan",
+    "tabs": [
+      "Tagihan siswa",
+      "Pembayaran",
+      "Buku kas"
+    ],
+    "rows": [
+      "Tagihan SPP",
+      "Bukti pembayaran",
+      "Realisasi anggaran"
     ]
   },
   "tata-usaha": {
     "role": "Operator / Tata Usaha",
-    "headline": "Stop buka belasan file Excel hanya untuk mencari satu data siswa.",
-    "description": "Bangun satu sumber data sekolah yang dapat digunakan kembali oleh modul yang terhubung.",
+    "headline": "Satu data siswa. Bukan belasan file Excel.",
+    "description": "Impor data induk sekolah, temukan informasi dengan cepat, dan susun laporan tanpa mengulang input yang sama.",
     "image": "office-scene.webp",
     "features": [
       {
@@ -109,12 +142,23 @@ export const marketingAngles = {
         "title": "Pencarian",
         "detail": "Cari dan filter data tanpa berpindah-pindah berkas."
       }
+    ],
+    "workspace": "Data induk sekolah",
+    "tabs": [
+      "Siswa",
+      "Kelas",
+      "Guru & staf"
+    ],
+    "rows": [
+      "Data siswa",
+      "Daftar kelas",
+      "Identitas sekolah"
     ]
   },
   "bk": {
     "role": "Guru BK",
-    "headline": "Siswa butuh didampingi, bukan sekadar dicatat. Jangan biarkan kasus tercecer.",
-    "description": "Satukan riwayat pembinaan, konseling dan tindak lanjut dengan akses sesuai kewenangan.",
+    "headline": "Fokus membimbing siswa. Bukan mengejar catatan kasus yang tercecer.",
+    "description": "Kelola konseling, asesmen, riwayat siswa dan tindak lanjut secara terstruktur sesuai hak akses.",
     "image": "counseling-day.webp",
     "features": [
       {
@@ -137,12 +181,23 @@ export const marketingAngles = {
         "title": "Laporan BK",
         "detail": "Gunakan ringkasan agregat tanpa memublikasikan catatan rahasia."
       }
+    ],
+    "workspace": "Bimbingan konseling",
+    "tabs": [
+      "Asesmen kebutuhan",
+      "Konseling",
+      "Tindak lanjut"
+    ],
+    "rows": [
+      "Layanan individu",
+      "Layanan kelompok",
+      "Rencana tindak lanjut"
     ]
   },
   "kurikulum": {
     "role": "Wakasek Kurikulum",
-    "headline": "Jangan biarkan program kurikulum hanya rapi di atas kertas.",
-    "description": "Pantau penugasan, jurnal guru, program kerja dan perangkat ajar dari satu ruang kerja.",
+    "headline": "Program kurikulum jangan hanya selesai di atas kertas.",
+    "description": "Pantau jurnal mengajar, penugasan, perangkat ajar dan progres program dalam satu ruang kerja.",
     "image": "classroom-scene.webp",
     "features": [
       {
@@ -165,12 +220,23 @@ export const marketingAngles = {
         "title": "Perangkat ajar",
         "detail": "Gunakan bantuan AI untuk draf yang dapat distandardisasi dan ditinjau."
       }
+    ],
+    "workspace": "Kurikulum & akademik",
+    "tabs": [
+      "Jurnal guru",
+      "Perangkat ajar",
+      "Program kerja"
+    ],
+    "rows": [
+      "Penugasan guru",
+      "Review jurnal",
+      "Program semester"
     ]
   },
   "kesiswaan": {
     "role": "Wakasek Kesiswaan",
-    "headline": "Pelanggaran jangan berhenti di buku catatan. Pastikan pembinaan berlanjut.",
-    "description": "Tinjau disiplin, prestasi dan tindak lanjut siswa agar keputusan pembinaan lebih terarah.",
+    "headline": "Catat pelanggaran. Pantau pembinaan. Jangan berhenti di buku catatan.",
+    "description": "Kelola disiplin, prestasi, riwayat siswa dan tindak lanjut dari data yang saling terhubung.",
     "image": "campus-day.webp",
     "features": [
       {
@@ -193,12 +259,23 @@ export const marketingAngles = {
         "title": "Laporan kesiswaan",
         "detail": "Gunakan rekap dari data yang sudah dimasukkan."
       }
+    ],
+    "workspace": "Disiplin & prestasi",
+    "tabs": [
+      "Pelanggaran",
+      "Prestasi",
+      "Pembinaan"
+    ],
+    "rows": [
+      "Catatan kedisiplinan",
+      "Rekap prestasi",
+      "Tindak lanjut pembinaan"
     ]
   },
   "yayasan": {
     "role": "Pengurus Yayasan / Pemilik",
-    "headline": "Awasi arah sekolah tanpa harus mengambil alih pekerjaan setiap bagian.",
-    "description": "Lihat operasional, tanggung jawab dan laporan sesuai kewenangan yang diberikan.",
+    "headline": "Ketahui apa yang berjalan di sekolah tanpa mengurus semuanya sendiri.",
+    "description": "Pantau laporan operasional dan tanggung jawab tim sesuai hak akses yang diberikan.",
     "image": "campus-scene.webp",
     "features": [
       {
@@ -221,12 +298,23 @@ export const marketingAngles = {
         "title": "Sistem terhubung",
         "detail": "Kelola berbagai kebutuhan dalam satu ruang kerja sekolah."
       }
+    ],
+    "workspace": "Ringkasan sekolah",
+    "tabs": [
+      "Operasional",
+      "Program & tugas",
+      "Laporan"
+    ],
+    "rows": [
+      "Review kegiatan",
+      "Program kerja",
+      "Laporan operasional"
     ]
   },
   "hr": {
     "role": "HR / SDM",
-    "headline": "Presensi, izin dan penggajian jangan lagi tercecer di tiga tempat berbeda.",
-    "description": "Rapikan administrasi pegawai, dari kehadiran sampai slip gaji pribadi.",
+    "headline": "Presensi sampai payroll. Jangan biarkan data pegawai tercecer.",
+    "description": "Kelola kehadiran, koreksi absensi, izin, cuti dan slip gaji dengan pembagian hak akses.",
     "image": "office-diorama.webp",
     "features": [
       {
@@ -249,12 +337,23 @@ export const marketingAngles = {
         "title": "Slip gaji",
         "detail": "Pegawai mengakses slip pribadi sesuai izin."
       }
+    ],
+    "workspace": "SDM & payroll",
+    "tabs": [
+      "Presensi",
+      "Izin & cuti",
+      "Payroll"
+    ],
+    "rows": [
+      "Rekap presensi",
+      "Pengajuan izin",
+      "Review payroll"
     ]
   },
   "perpustakaan": {
     "role": "Pustakawan",
-    "headline": "Buku boleh berpindah tangan. Jejak peminjamannya jangan sampai hilang.",
-    "description": "Kelola katalog, peminjaman dan aktivitas perpustakaan tanpa bergantung pada buku tulis.",
+    "headline": "Buku boleh berpindah tangan. Jejak peminjamannya jangan hilang.",
+    "description": "Kelola katalog, anggota, peminjaman, pengembalian dan laporan perpustakaan tanpa bergantung pada buku tulis.",
     "image": "book-students.webp",
     "features": [
       {
@@ -297,12 +396,23 @@ export const marketingAngles = {
         "title": "Beban kerja ganda",
         "detail": "Akses modul perpustakaan dan pekerjaan lain sesuai peran."
       }
+    ],
+    "workspace": "Perpustakaan",
+    "tabs": [
+      "Katalog buku",
+      "Peminjaman",
+      "Pengembalian"
+    ],
+    "rows": [
+      "Data katalog",
+      "Pinjaman aktif",
+      "Rekap pengembalian"
     ]
   },
   "sarpras": {
     "role": "Petugas Sarpras",
-    "headline": "Jangan tunggu aset hilang baru mencari catatan inventaris.",
-    "description": "Kenali lokasi, kondisi dan riwayat barang sekolah dari satu sistem.",
+    "headline": "Jangan tunggu barang hilang baru mencari catatan aset.",
+    "description": "Pantau inventaris per ruang, kondisi barang, peminjaman dan perawatan dari satu sistem.",
     "image": "school-diorama.webp",
     "features": [
       {
@@ -325,6 +435,17 @@ export const marketingAngles = {
         "title": "Pengadaan & laporan",
         "detail": "Kelola penerimaan, mutasi dan rekap sarpras."
       }
+    ],
+    "workspace": "Inventaris sarpras",
+    "tabs": [
+      "Inventaris",
+      "Peminjaman",
+      "Perawatan"
+    ],
+    "rows": [
+      "Daftar inventaris",
+      "Permintaan barang",
+      "Jadwal perawatan"
     ]
   }
 } as const;

@@ -10,4 +10,6 @@ const headlines=Object.values(angles).map(a=>a.headline);assert.equal(new Set(he
 const landing=fs.readFileSync('components/SekolaLanding.tsx','utf8');
 assert(!landing.includes('href={checkoutUrls.monthly}'));assert(!landing.includes('plans.monthly.price'));assert(landing.includes('href={checkoutUrls.lifetime}'));
 const angle=fs.readFileSync('components/AngleLanding.tsx','utf8');assert(angle.includes('checkoutUrls.lifetime'));assert(!angle.includes('/daftar'));assert(angle.includes('Super Admin'));assert(angle.includes('SekolaDemo'));
+for(const a of Object.values(angles)){assert(a.workspace);assert.equal(a.tabs.length,3);assert.equal(a.rows.length,3);}
+assert(angle.includes('WorkspacePreview'));assert(angle.includes('bukan tangkapan layar'));assert(!angle.includes("'/landing/'+a.image"));
 console.log('PASS: 11 unique angle routes, lifetime-only public offer, no public registration links.');
