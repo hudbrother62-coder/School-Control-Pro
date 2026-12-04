@@ -1,0 +1,3 @@
+# Marketing angles — 4 December 2026
+
+11 explicit public routes: /kepala-sekolah, /guru, /bendahara, /tata-usaha, /bk, /kurikulum, /kesiswaan, /yayasan, /hr, /perpustakaan, /sarpras. Reuses SekolaPro branding, demo and existing lifetime checkout. Existing monthly subscriber data and internal plan handling are intentionally preserved. Current repository offer Rp149,000 for first 100 members, Rp599,000 thereafter, retained pending owner adjustment. /daftar remains closed: registration needs verified payment and privileged provisioning, not a public shared-code bypass. CI must pass before merge; verify all routes and responsive rendering in preview. No database changes.

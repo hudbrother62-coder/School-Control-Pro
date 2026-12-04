@@ -125,3 +125,5 @@
 .sp[data-theme=light] .sp-book-stage{background:radial-gradient(ellipse at 65% 50%,#d9c6ff88,transparent 65%),radial-gradient(ellipse at 85% 85%,#cbe5ff88,transparent 60%),#f3f4fa}
 .sp-book-copy>*,.sp-book-outro>*{will-change:opacity,transform}
 .sp[data-reduced=true] .sp-book-copy>*{opacity:1!important;transform:none!important;will-change:auto}
+
+.sp-price-grid.sp-price-single{grid-template-columns:minmax(0,1fr);max-width:680px;margin-inline:auto}
